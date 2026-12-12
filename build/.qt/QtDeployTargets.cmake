@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_VlinuxThemeManager_FILE /mnt/share/Vlinux-theme-manager/build/src/VlinuxThemeManager)
+set(__QT_DEPLOY_TARGET_VlinuxThemeManager_TYPE EXECUTABLE)

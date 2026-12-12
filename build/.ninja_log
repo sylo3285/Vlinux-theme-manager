@@ -1,0 +1,15 @@
+# ninja log v7
+2	22	1788547445768744547	src/VlinuxThemeManager_autogen/timestamp	bc3ebcc389b6e621
+2	22	1788547445768744547	src/VlinuxThemeManager_autogen/mocs_compilation.cpp	bc3ebcc389b6e621
+2	22	1788547445768744547	/mnt/share/Vlinux-theme-manager/build/src/VlinuxThemeManager_autogen/timestamp	bc3ebcc389b6e621
+2	22	1788547445768744547	/mnt/share/Vlinux-theme-manager/build/src/VlinuxThemeManager_autogen/mocs_compilation.cpp	bc3ebcc389b6e621
+165	1587	1788546499198666470	src/CMakeFiles/VlinuxThemeManager.dir/VlinuxThemeManager_autogen/mocs_compilation.cpp.o	1141038d07aa83da
+165	1619	1788546499198910364	src/CMakeFiles/VlinuxThemeManager.dir/main.cpp.o	7e6b7c43a6fe115e
+1244	1427	1788502762922379848	src/VlinuxThemeManager	8b0705849451a249
+165	1639	1788546499199091087	src/CMakeFiles/VlinuxThemeManager.dir/mainwindow.cpp.o	5ef65f8dfb5f1275
+2	22	1788547554059458782	src/VlinuxThemeManager_autogen/timestamp	bc3ebcc389b6e621
+2	22	1788547554059458782	src/VlinuxThemeManager_autogen/mocs_compilation.cpp	bc3ebcc389b6e621
+2	22	1788547554059458782	/mnt/share/Vlinux-theme-manager/build/src/VlinuxThemeManager_autogen/timestamp	bc3ebcc389b6e621
+2	22	1788547554059458782	/mnt/share/Vlinux-theme-manager/build/src/VlinuxThemeManager_autogen/mocs_compilation.cpp	bc3ebcc389b6e621
+23	1126	1788547554081393737	src/CMakeFiles/VlinuxThemeManager.dir/themes.cpp.o	2b610eeab86bdda9
+1126	1318	1788547555184772703	src/VlinuxThemeManager	cd6a62891a6b8c37

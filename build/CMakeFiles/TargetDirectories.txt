@@ -1,0 +1,7 @@
+/mnt/share/Vlinux-theme-manager/build/CMakeFiles/edit_cache.dir
+/mnt/share/Vlinux-theme-manager/build/CMakeFiles/rebuild_cache.dir
+/mnt/share/Vlinux-theme-manager/build/src/CMakeFiles/VlinuxThemeManager.dir
+/mnt/share/Vlinux-theme-manager/build/src/CMakeFiles/edit_cache.dir
+/mnt/share/Vlinux-theme-manager/build/src/CMakeFiles/rebuild_cache.dir
+/mnt/share/Vlinux-theme-manager/build/src/CMakeFiles/VlinuxThemeManager_autogen_timestamp_deps.dir
+/mnt/share/Vlinux-theme-manager/build/src/CMakeFiles/VlinuxThemeManager_autogen.dir

@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/mnt/share/Vlinux-theme-manager/build/cmake_install.cmake",
+		"/mnt/share/Vlinux-theme-manager/build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
